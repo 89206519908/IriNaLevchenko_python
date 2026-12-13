@@ -219,3 +219,10 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 .vscode/
+Тренировка/
+less 4/
+calculator_abc.py
+calculator.py
+string_processor.py
+test_example.py
+test_string_processor.pySD
